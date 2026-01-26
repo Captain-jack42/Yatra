@@ -1,9 +1,12 @@
-🌍 Yatra Web App
+#🌍 Yatra Web App
+
 Yatra is a full-stack travel assistant platform that allows users to book flights, hotels, car rentals, and tour packages—all in one place. It integrates immersive AR/VR experiences, Google Maps routing, and Wikipedia API data to provide travelers with a pre-visit overview of monuments and destinations. With AI-powered recommendations, Yatra makes trip planning smarter and more engaging.
 
-Live Demo: Yatra Web App
+#Live Demo: Yatra Web App
 
-✨ Features
+#✨ Features
+
+
 Flight Booking – Search and book flights with ease.
 
 Hotel Booking – Explore hotels with filters for price, location, and amenities.
@@ -26,7 +29,9 @@ Searchable Destinations – Filter by location, price, and activities.
 
 Unified Dashboard – Manage bookings and preferences in one place.
 
-🛠️ Tech Stack
+#🛠️ Tech Stack
+
+
 Layer	Technologies Used
 Frontend	HTML, CSS, JavaScript
 Backend	Node.js, Express.js
@@ -37,7 +42,11 @@ AR/VR	WebXR / Three.js
 Templating	EJS
 Deployment	Render, Docker, CI/CD pipelines
 Email Service	Nodemailer
-📦 Dependencies
+
+
+#📦 Dependencies
+
+
 json
 "axios": "^1.8.4",
 "body-parser": "^1.20.3",
@@ -49,8 +58,12 @@ json
 "mongoose": "^8.12.2",
 "node-fetch": "^2.7.0",
 "nodemailer": "^6.10.0"
-🚀 Getting Started
+
+
+#🚀 Getting Started
 Prerequisites
+
+
 Node.js  (v16+ recommended)
 
 MongoDB (local or cloud instance)
@@ -58,6 +71,8 @@ MongoDB (local or cloud instance)
 API keys for Google Maps, Wikipedia, and Google Gemini
 
 Installation
+
+
 bash
 # Clone the repository
 git clone https://github.com/your-username/yatra-web-app.git
